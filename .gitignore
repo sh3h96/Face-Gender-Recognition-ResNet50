@@ -1,0 +1,6 @@
+*.pth
+*.rar
+.venv/
+.idea/
+images/
+__pycache__/
